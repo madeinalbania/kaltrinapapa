@@ -1,0 +1,488 @@
+﻿<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siguria Kibernetike | Awareness Shqip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <p>Ndërtojmë mbrojtjen...</p>
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+
+  <button class="top-btn" id="topBtn" aria-label="Kthehu lart">↑</button>
+
+  <header class="navbar" id="navbar">
+    <div class="brand">KALTRINA PROJECT</div>
+    <nav>
+      <a href="#hero">Faqja kryesore</a>
+      <a href="#security">Çfarë është</a>
+      <a href="#attacks">Sulmet</a>
+      <a href="#teen">Rreziqet</a>
+      <a href="#quiz">Testi</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="soundToggle" title="Zgjidh tingullin">🔈</button>
+      <button class="icon-btn" id="themeToggle" title="Ndërroni temën">🌗</button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <small class="eyebrow">Platforma juaj e sigurisë kibernetike</small>
+        <h1>Ndërgjegjësim për <span>Sigurinë Kibernetike</span></h1>
+        <p>Kuptoni rreziqet, mbroni informacionin dhe krijoni një mjedis dixhital të sigurt për shkollën, familjen dhe biznesin.</p>
+        <div class="hero-cta">
+          <a href="#security" class="btn primary">Mësoni më shumë</a>
+          <a href="#quiz" class="btn secondary">Filloni testin</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong id="countAttack">0</strong>
+            <span>Sulme kibernetike sot</span>
+          </div>
+          <div>
+            <strong id="countHacks">0</strong>
+            <span>Llogari të hakuara / min</span>
+          </div>
+          <div>
+            <strong id="countPhish">0</strong>
+            <span>Phishing email / ditë</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <div class="typing-card">
+          <p class="type-label">Mesazh sigurie:</p>
+          <p class="typing" id="typingText"></p>
+        </div>
+        <div class="floating-icons">
+          <span>🛡️</span>
+          <span>🔒</span>
+          <span>💻</span>
+          <span>⚠️</span>
+          <span>📡</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bg"></div>
+  </section>
+
+  <main>
+    <section class="section glass" id="security">
+      <div class="section-intro">
+        <p class="section-tag">Çfarë është</p>
+        <h2>Çfarë është siguria kibernetike?</h2>
+        <p>Siguria kibernetike mbron sistemet, rrjetet dhe të dhënat nga sulmet dixhitale. Është thelbësore për të gjitha moshat, veçanërisht adoleshentët dhe bizneset.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="icon">🧠</span>
+          <h3>Mbështetje për të dhënat</h3>
+          <p>Mbron informacionin personal nga vjedhja dhe keqpërdorimi.</p>
+        </article>
+        <article class="info-card">
+          <span class="icon">🌐</span>
+          <h3>Ruajtje e reputacionit</h3>
+          <p>Ndihmon bizneset dhe shkollat të qëndrojnë të besueshme dhe të sigurt.</p>
+        </article>
+        <article class="info-card">
+          <span class="icon">🚀</span>
+          <h3>Stabilitet në rrjet</h3>
+          <p>Parandalon ndërprerjet dhe humbjen e të dhënave në rrjetet e përdoruesve.</p>
+        </article>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span>1990</span>
+          <p>Shfaqja e virusëve të parë dhe nevoja për mbrojtje.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <span>2000</span>
+          <p>Rritje e sulmeve phishing dhe mbrojtje e kompleksuar.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <span>2020</span>
+          <p>Ransomware, spyware dhe AI në luftën kibernetike.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="attacks">
+      <div class="section-intro">
+        <p class="section-tag">Llojet e sulmeve</p>
+        <h2>Sulmet më të rrezikshme kibernetike</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="attack-card reveal" data-modal="modal-malware">
+          <div class="attack-icon">🛠️</div>
+          <h3>Malware</h3>
+          <p>Softuer i dëmshëm që shkatërron ose kontrollon pajisjen tuaj.</p>
+          <span class="danger">Rrezik i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-virus">
+          <div class="attack-icon">🦠</div>
+          <h3>Viruse</h3>
+          <p>Programet që riprodhohen dhe përhapen brenda sistemeve.</p>
+          <span class="danger">Rrezik i mesëm</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-phishing">
+          <div class="attack-icon">🎣</div>
+          <h3>Phishing</h3>
+          <p>Mesazhe të rreme që synojnë të vjedhin fjalëkalime.</p>
+          <span class="danger">Rrezik i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-ransomware">
+          <div class="attack-icon">🔒</div>
+          <h3>Ransomware</h3>
+          <p>Bllokon të dhënat dhe kërkon shpërblim për çelësin.</p>
+          <span class="danger">Rrezik shumë i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-password">
+          <div class="attack-icon">🔑</div>
+          <h3>Fjalëkalime</h3>
+          <p>Bruteforce, rikuperim dhe keqpërdorim i kredencialeve.</p>
+          <span class="danger">Rrezik i mesëm</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-social">
+          <div class="attack-icon">🧑‍🤝‍🧑</div>
+          <h3>Inxhinieri shoqërore</h3>
+          <p>Manipulim njerëzor për të marrë informacion të fshehtë.</p>
+          <span class="danger">Rrezik i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-account">
+          <div class="attack-icon">👤</div>
+          <h3>Hakuar llogari</h3>
+          <p>Hyrje e paautorizuar në rrjetet dhe shërbimet tuaja.</p>
+          <span class="danger">Rrezik shumë i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+        <article class="attack-card reveal" data-modal="modal-spyware">
+          <div class="attack-icon">🕵️‍♂️</div>
+          <h3>Spyware</h3>
+          <p>Përgjim i fshehtë që vëzhgon veprimet tuaja.</p>
+          <span class="danger">Rrezik i lartë</span>
+          <button class="link-btn">Mëso më shumë</button>
+        </article>
+      </div>
+      <div class="terminal-section reveal">
+        <div class="terminal-window">
+          <div class="term-bar"><span></span><span></span><span></span></div>
+          <div class="term-body" id="terminalText">
+            <p>> Inicioni skanimin e rrjetit...</p>
+            <p>> Gjetje të dyshimta: 42</p>
+            <p>> Mbrojtja aktive: Firewall + Antivirus</p>
+            <p>> Analizë e trafikut në kohë reale...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section glass" id="teen">
+      <div class="section-intro">
+        <p class="section-tag">Rreziqet</p>
+        <h2>Rreziqet online për adoleshentët</h2>
+        <p>Adoleshentët janë një target i madh për mashtrimet e mediave sociale, phishing dhe format e tjera të sulmeve.</p>
+      </div>
+      <div class="warning-grid">
+        <article class="warning-card reveal">
+          <h3>Skema të rreme</h3>
+          <p>Postime dhe fitime të rreme që kërkojnë informacion personal.</p>
+        </article>
+        <article class="warning-card reveal">
+          <h3>Dhuna në internet</h3>
+          <p>Kyçja online dhe ngacmimi mund të ndikojë seriozisht në mirëqenie.</p>
+        </article>
+        <article class="warning-card reveal">
+          <h3>Predatorët online</h3>
+          <p>Mos ndani vendndodhjen dhe informacione të ndjeshme me të panjohur.</p>
+        </article>
+        <article class="warning-card reveal">
+          <h3>Humbja e llogarive të lojërave</h3>
+          <p>Kontrolloni cilësimet dhe mos përdorni fjalëkalime të dobëta.</p>
+        </article>
+      </div>
+      <div class="scenario reveal">
+        <div>
+          <h3>Simulim i mesazhit phishing</h3>
+          <p>“Kontrolloni llogarinë tuaj tani! Klikoni këtë lidhje për të rifituar aksesin.”</p>
+          <p class="alert">Këshillë: Mos klikoni lidhje të panjohura, kontrolloni domenin dhe kërkoni sinjale të dyshimta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="protect">
+      <div class="section-intro">
+        <p class="section-tag">Mbrojtja</p>
+        <h2>Si të qëndroni të sigurt online</h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card reveal">
+          <span>1</span>
+          <h3>Fjalëkalime të forta</h3>
+          <p>Përdorni kombinime të gjata dhe unike të karaktereve.</p>
+        </article>
+        <article class="step-card reveal">
+          <span>2</span>
+          <h3>Autentikimi 2FA</h3>
+          <p>Shtoni një shtresë sigurie me kod për çdo hyrje.</p>
+        </article>
+        <article class="step-card reveal">
+          <span>3</span>
+          <h3>Mos hapni lidhje të dyshimta</h3>
+          <p>Kontrolloni gjithmonë URL-në përpara se të klikoni.</p>
+        </article>
+        <article class="step-card reveal">
+          <span>4</span>
+          <h3>Shkarkime të sigurta</h3>
+          <p>Përdorni dyqanet zyrtare dhe skano dokumentet para hapjes.</p>
+        </article>
+        <article class="step-card reveal">
+          <span>5</span>
+          <h3>Përdorni VPN</h3>
+          <p>Mbrohuni në rrjete publike dhe ruani privatësinë.</p>
+        </article>
+      </div>
+      <div class="checklist reveal">
+        <h3>Kontrolli i shpejtë i sigurisë</h3>
+        <ul>
+          <li><input type="checkbox" checked disabled /> Fjalëkalimet unike janë aktivë</li>
+          <li><input type="checkbox" checked disabled /> Autentikimi 2FA është i vendosur</li>
+          <li><input type="checkbox" checked disabled /> Lidhjet janë verifikuar</li>
+          <li><input type="checkbox" checked disabled /> Software është i azhurnuar</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section glass" id="password">
+      <div class="section-intro">
+        <p class="section-tag">Fjalëkalime</p>
+        <h2>Siguria e fjalëkalimit</h2>
+      </div>
+      <div class="password-layout">
+        <div class="password-panel reveal">
+          <label>Përdorni fjalëkalim:</label>
+          <input type="text" id="passwordInput" placeholder="Shkruaj fjalëkalimin këtu" autocomplete="off" />
+          <div class="meter" id="passwordMeter"></div>
+          <p class="meter-text" id="meterText">Forca e fjalëkalimit: N/A</p>
+          <button class="btn primary" id="generateBtn">Gjenero fjalëkalim</button>
+        </div>
+        <div class="password-tips reveal">
+          <h3>Këshilla për fjalëkalime të sigurta</h3>
+          <ul>
+            <li>Përdorni me pak 12 karaktere</li>
+            <li>Fusni shkronja, numra dhe simbole</li>
+            <li>Mos rishfrytëzoni të njëjtin fjalëkalim</li>
+            <li>Përdorni fraza unike dhe të lehta për të mbajtur mend</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="social">
+      <div class="section-intro">
+        <p class="section-tag">Media sociale</p>
+        <h2>Siguria në rrjetet sociale</h2>
+      </div>
+      <div class="social-grid reveal">
+        <div class="social-card">
+          <h3>Privatësia</h3>
+          <p>Kontrolloni cilësimet dhe kufizoni informacionin publik.</p>
+        </div>
+        <div class="social-card">
+          <h3>Llogaritë e rreme</h3>
+          <p>Verifikoni profilet dhe mos përgjigjuni ndaj kërkesave të panjohura.</p>
+        </div>
+        <div class="social-card">
+          <h3>Publikimi i sigurt</h3>
+          <p>Mos ndani adresën, shkollën ose detajet personale.</p>
+        </div>
+      </div>
+      <div class="safe-post reveal">
+        <h3>A është e sigurt të postoni këtë?</h3>
+        <div class="post-check">
+          <p>“A do ta dija nënën time?”</p>
+          <p>“A do ta përdorja këtë informacion për të më mbrojtur?”</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section glass" id="life">
+      <div class="section-intro">
+        <p class="section-tag">Shkolla & jeta</p>
+        <h2>Siguria e përditshme në klasë</h2>
+      </div>
+      <div class="life-grid reveal">
+        <div class="life-card">
+          <h3>Komputerat publik</h3>
+          <p>Mos lini llogaritë e hapura dhe hiqni kartat USB të panjohura.</p>
+        </div>
+        <div class="life-card">
+          <h3>USB të panjohur</h3>
+          <p>Një USB i pavërtetuar mund të infektojë pajisjen me malware.</p>
+        </div>
+        <div class="life-card">
+          <h3>Email-e dyshimta</h3>
+          <p>Mos hapni bashkëngjitje nga burime të panjohura.</p>
+        </div>
+      </div>
+      <div class="do-dont reveal">
+        <div>
+          <h4>Bëje</h4>
+          <p>Përdorni cloud të sigurt dhe bëni kopje rezervë rregullisht.</p>
+        </div>
+        <div>
+          <h4>Mos e bëj</h4>
+          <p>Mos ndani informacionin tuaj në vendet publike.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tech">
+      <div class="section-intro">
+        <p class="section-tag">Teknologjitë</p>
+        <h2>Redi i teknologjive të sigurisë</h2>
+      </div>
+      <div class="tech-grid reveal">
+        <article class="tech-card">
+          <span>🛡️</span>
+          <h3>Antivirus</h3>
+          <p>Skanon dhe eliminon kërcënimet në kohë reale.</p>
+        </article>
+        <article class="tech-card">
+          <span>🔥</span>
+          <h3>Firewall</h3>
+          <p>Kontrollon trafikun dhe ndalon hyrjet e paautorizuara.</p>
+        </article>
+        <article class="tech-card">
+          <span>🔐</span>
+          <h3>Kriptim</h3>
+          <p>Mbështjell të dhënat tuaja për të mbrojtur privatësinë.</p>
+        </article>
+        <article class="tech-card">
+          <span>🌐</span>
+          <h3>VPN</h3>
+          <p>Fsheh aktivitetin dhe ruan lidhjen tuaj në rrjete të pasigurta.</p>
+        </article>
+        <article class="tech-card">
+          <span>👁️</span>
+          <h3>Biometrikë</h3>
+          <p>Siguria me njohjen e fytyrës ose shenjës së gishtit.</p>
+        </article>
+        <article class="tech-card">
+          <span>🤖</span>
+          <h3>AI Siguria</h3>
+          <p>Analizon modelet dhe parashikon sulmet përpara se të ndodhin.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section glass" id="stats">
+      <div class="section-intro">
+        <p class="section-tag">Fakte live</p>
+        <h2>Statistika dhe trendet e sigurisë</h2>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <h3>99%</h3>
+          <p>Sulme që mund të parandalohen me edukim.</p>
+        </div>
+        <div class="stat-card">
+          <h3>73%</h3>
+          <p>Rritje e phishing gjatë vitit të fundit.</p>
+        </div>
+        <div class="stat-card">
+          <h3>45%</h3>
+          <p>Bizneset që nuk kanë politika të forta sigurie.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tips">
+      <div class="section-intro">
+        <p class="section-tag">Këshilla të shpejta</p>
+        <h2>20 Sekonda për siguri më të mirë</h2>
+      </div>
+      <div class="tips-slider reveal" id="tipSlider">
+        <div class="tip-card active">Nuk duhet të rindëzni të njëjtat fjalëkalime.</div>
+        <div class="tip-card">Përditësoni aplikacionet çdo javë.</div>
+        <div class="tip-card">Kontrolloni çdo lidhje para se të klikoni.</div>
+        <div class="tip-card">Përdorni antivirus të përditësuar.</div>
+        <div class="tip-card">Kopi rezervë për dokumentet e rëndësishme.</div>
+      </div>
+      <button class="btn secondary" id="randomTip">Gjenero këshillën</button>
+    </section>
+
+    <section class="section glass" id="quiz">
+      <div class="section-intro">
+        <p class="section-tag">Test</p>
+        <h2>Test interaktiv i sigurisë</h2>
+      </div>
+      <div class="quiz-card reveal">
+        <div class="quiz-header">
+          <div>
+            <p>Pikë: <span id="quizScore">0</span></p>
+            <p>Pyetja <span id="quizCurrent">1</span>/5</p>
+          </div>
+          <div class="progress-bar"><div id="quizProgress"></div></div>
+        </div>
+        <div class="quiz-question" id="quizQuestion">Ngarkimi i pyetjes...</div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-footer">
+          <button class="btn secondary" id="nextBtn">Tjetër</button>
+          <button class="btn primary" id="restartBtn">Rifillo</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Rreth projektit</h3>
+        <p>Një prezantim profesional për ndërgjegjësimin e sigurisë kibernetike në shkollë dhe biznes.</p>
+      </div>
+      <div>
+        <h3>Ekipi</h3>
+        <p>Kristo | Dizajn</p>
+        <p>Arsel | Kodim</p>
+      </div>
+      <div>
+        <h3>Kontakto</h3>
+        <p>email@example.com</p>
+        <div class="social-icons">
+          <a href="#">🐦</a>
+          <a href="#">💼</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Siguria Kibernetike. Të drejtat e rezervuara.</p>
+  </footer>
+
+  <div class="modal" id="modalWindow">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">×</button>
+      <h3 id="modalTitle">Detajet</h3>
+      <p id="modalText">Informacion në lidhje me sulmin.</p>
+    </div>
+  </div>
+
+  <audio id="clickAudio" src="" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
